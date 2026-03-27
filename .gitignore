@@ -1,0 +1,60 @@
+# Dart/Pub related
+.dart_tool/
+.packages
+pubspec.lock
+
+# Flutter related
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-versions
+.flutter-*
+
+# Build outputs
+build/
+
+# IDEs and editors
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
+
+# Android
+*.apk
+*.aar
+*.jks
+
+# iOS
+Pods/
+DerivedData/
+*.xcworkspace
+*.xcuserstate
+*.xcuserdatad
+*.xcsettings
+*.xcodeproj
+*.xcconfig
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# Linux
+*.so
+
+# Windows
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+*.appx
+*.appxsym
+*.appxupload
+
+# Web
+web/generated_plugin_registrant.dart
+
+# Others
+untranslated_messages.txt
+assets/config.json
