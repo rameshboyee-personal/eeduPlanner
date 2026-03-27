@@ -1,0 +1,1 @@
+ /Users/dharma.jalla/Documents/EeduPlanner/lib/localization/app_localizations_en.dart /Users/dharma.jalla/Documents/EeduPlanner/untranslated_messages.txt /Users/dharma.jalla/Documents/EeduPlanner/lib/localization/app_localizations.dart:  /Users/dharma.jalla/Documents/EeduPlanner/l10n.yaml /Users/dharma.jalla/Documents/EeduPlanner/lib/localization/intl_en.arb

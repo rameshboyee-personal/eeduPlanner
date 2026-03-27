@@ -1,0 +1,32 @@
+name: eedu_planner
+description: EeduPlanner — daily expenses, task management and marriage eedulu planner with Google Sheets backend.
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  http: ^0.13.5
+  mobx: ^2.0.7
+  flutter_mobx: ^2.0.6
+  provider: ^6.0.5
+  fl_chart: ^1.2.0
+  shimmer: ^2.0.0
+  intl: ^0.20.2
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/config.json
+  # Enable generation of localized code via flutter gen-l10n
+  generate: true

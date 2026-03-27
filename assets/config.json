@@ -1,0 +1,10 @@
+{
+  "apiBaseUrl": "https://script.google.com/macros/s/AKfycbyCAn_fVTCbDI3QE1Fs_w6vOOZTzll9pQVvUDxxMvB6F5HwFvE6dc_o94uTidpSQBYI/exec",
+  "sheets": {
+    "tasks": "tasks",
+    "expenses": "expenses",
+    "categories": "categories",
+    "eedulu": "eedulu"
+  }
+}
+
